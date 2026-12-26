@@ -14,3 +14,7 @@ A life-size, 3D-printable hand that holds a pencil in a writing grip.
 - If it rocks on a table, lightly sand the three flat areas on a level surface.
 
 The pencil fit and balance come from the model's geometry and have not been test-printed yet.
+
+## License
+
+© 2026 reallycoolfish. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can print, share and adapt this model, including commercially, as long as you give credit.
